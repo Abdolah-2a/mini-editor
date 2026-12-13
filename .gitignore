@@ -1,0 +1,9 @@
+*.exe
+*.obj
+*.o
+*.out
+minieditor
+.vs/
+.vscode/
+x64/
+Debug/
